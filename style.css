@@ -22,6 +22,11 @@ header a {
     background-color: brown;
 }
 
+a {
+    text-decoration: none;
+}
+
+
 header a:link, header a:active, header a:visited {
     color: lemonchiffon;
 }

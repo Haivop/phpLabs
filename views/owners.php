@@ -1,6 +1,6 @@
-<?php include 'doc-header.php' ?>
+<?php include './page-component/doc-header.php' ?>
 <body>
-    <?php include 'header.php' ?>
+    <?php include './page-component/header.php' ?>
     <table>
         <caption><h3>Owners</h3></caption>
         <thead>
@@ -13,7 +13,7 @@
         </thead>
         <?php 
             $vehicles = null; 
-            include 'getOwners.php'; 
+            include '../controllers/getOwners.php'; 
             foreach ($owners as $owner): 
         ?>
             <tr>

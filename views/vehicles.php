@@ -1,6 +1,7 @@
-<?php include 'doc-header.php' ?>
+<?php include './page-component/doc-header.php' ?>
 <body>
-    <?php include 'header.php' ?>
+    <?php include './page-component/header.php' ?>
+    <a class="btn" href="createVehicle.php">Create New</a>
     <table>
         <caption><h3>Vehicles</h3></caption>
         <thead>
@@ -16,7 +17,7 @@
                 <td>Address</td>
             </tr>
         </thead>
-        <?php include 'getVehicles.php'; foreach ($vehicles as $vehicle): ?>
+        <?php include '../controllers/getVehicles.php'; foreach ($vehicles as $vehicle): ?>
             <tr>
                 <?php foreach ($vehicle as $key => $value): ?>
                     <?php if ($key != 'owner_id' && $key != 'lastname'): ?>
