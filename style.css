@@ -26,6 +26,14 @@ a {
     text-decoration: none;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input{
+    margin: 10px;
+}
 
 header a:link, header a:active, header a:visited {
     color: lemonchiffon;

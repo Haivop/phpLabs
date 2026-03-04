@@ -1,8 +1,10 @@
 <?php
-    $connetiontoserver = mysqli_connect("localhost", "root", "", "auto_db");
+    $conn = mysqli_connect(
+        "localhost", 
+        "root", 
+        "", 
+        "auto_db",
+        );
 
-    if($connetiontoserver){ 
-        echo "<script>console.log('Connection created!')</script>";
-    } else{
-        echo "<script>console.log('Connection failed!')</script>";
-    };
+    if($conn->connect_error) die("Connection failed: " . $conn->connect_error);
+

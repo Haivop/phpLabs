@@ -8,9 +8,9 @@
         $SELECT_QUERY_VEHICLES = "SELECT id, name_, mark, license_plate, year_, color, condition_, address_ 
             FROM vehicles v
             WHERE owner_id = $owner_id";
-        $query = mysqli_query($connetiontoserver, $SELECT_QUERY_VEHICLES);
+        $query = mysqli_query($conn, $SELECT_QUERY_VEHICLES);
         $vehicles = mysqli_fetch_all($query, MYSQLI_ASSOC);
     }
 
-    $query = mysqli_query($connetiontoserver, $SELECT_QUERY_OWNERS);
+    $query = mysqli_query($conn, $SELECT_QUERY_OWNERS);
     $owners = mysqli_fetch_all($query, MYSQLI_ASSOC);
