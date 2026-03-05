@@ -1,4 +1,4 @@
-<?php require_once("../Connections/AutoServiceDB.php");
+<?php require_once("./Connections/AutoServiceDB.php");
 
     if($_SERVER['REQUEST_METHOD'] === 'POST'){ 
 
@@ -40,5 +40,8 @@
             echo "<script>console.log('Error: " . $POST_QUERY . "<br>" . mysqli_error($conn) . "')<script>";
         }
 
-        header("Location: ../views/vehicles.php");
+        $stmt->close();
+        $conn->close();
+
+        header("Location: ../vehicles.php");
     }   

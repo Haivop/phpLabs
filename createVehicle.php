@@ -1,7 +1,7 @@
 <?php include './page-component/doc-header.php' ?>
 <body>
     <?php include './page-component/header.php' ?>
-    <form action="../controllers/postVehicle.php" method="POST">
+    <form action="controllers/postVehicle.php" method="POST">
         <label for="owner">Owner Lastname</label><br>
         <input id="owner" name="lastname" type="text" autocomplete="none"> <br>
 

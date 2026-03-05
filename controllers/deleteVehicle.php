@@ -1,4 +1,4 @@
-<?php require_once("../Connections/AutoServiceDB.php");
+<?php require_once("./Connections/AutoServiceDB.php");
     
     $DELETE_QUERY = "DELETE FROM Vehicles WHERE id = ?";
     $stmt = $conn->prepare($DELETE_QUERY);
@@ -17,8 +17,9 @@
     }
 
     $stmt->close();
+    $conn->close();
 
-    header("Location: ../views/vehicles.php");
+    header("Location: ../vehicles.php");
 
 
     

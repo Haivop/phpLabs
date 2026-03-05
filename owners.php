@@ -13,7 +13,7 @@
         </thead>
         <?php 
             $vehicles = null; 
-            include '../controllers/getOwners.php'; 
+            include 'controllers/getOwners.php'; 
             foreach ($owners as $owner): 
         ?>
             <tr>

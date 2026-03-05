@@ -1,8 +1,8 @@
 <?php include './page-component/doc-header.php' ?>
 <body>
     <?php include './page-component/header.php' ?>
-    <form action="../controllers/updateVehicle.php?id=<?= $_GET['vehicle'] ?>" method="POST">
-        <?php include '../controllers/getVehicle.php' ?>
+    <form action="controllers/updateVehicle.php?id=<?= $_GET['vehicle'] ?>" method="POST">
+        <?php include 'controllers/getVehicle.php' ?>
         <label for="owner">Owner Lastname</label><br>
         <input id="owner" name="lastname" type="text" autocomplete="none" value="<?= $lastname ?>"> <br>
 

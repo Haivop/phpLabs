@@ -1,4 +1,4 @@
-<?php require_once("../Connections/AutoServiceDB.php");
+<?php require_once("./Connections/AutoServiceDB.php");
     
     $SELECT_QUERY = "SELECT v.id as id, lastname, name_, mark, license_plate, year_, color, condition_, address_ 
         FROM vehicles v
@@ -27,4 +27,7 @@
     );
 
     $stmt->fetch();
+
+    $stmt->close();
+    $conn->close();
     

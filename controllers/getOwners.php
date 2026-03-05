@@ -1,4 +1,4 @@
-<?php require_once("../Connections/AutoServiceDB.php");
+<?php require_once("./Connections/AutoServiceDB.php");
 
     $owner_id = isset($_GET['owner']) ? (int)$_GET['owner'] : 0;
 

@@ -32,6 +32,9 @@
             echo "<script>console.log('Error: " . $POST_QUERY . "<br>" . mysqli_error($conn) . "')<script>";
         }
 
-        header("Location: ../views/vehicles.php");
+        $stmt->close();
+        $conn->close();
+
+        header("Location: ../vehicles.php");
     }   
 
